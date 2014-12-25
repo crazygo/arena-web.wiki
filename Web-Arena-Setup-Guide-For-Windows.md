@@ -64,7 +64,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 3. Once the installation is done, open the command prompt and run following commands to verify the successful installation as shown below:
 **node –v**
-**npm –v **
+**npm –v**
 These commands should display version of the installed node and npm
 [[setup/nodejs_installation_verify.png|setup guide]]
 
@@ -91,72 +91,76 @@ These commands should display version of the installed node and npm
 
 8. Next, install bower globally by running following command in the command prompt:
 
-**npm install –g bower**
+   **npm install –g bower**
 
-[[setup/bower_install.png|setup guide]]
-Once bower is successfully installed you should be able to see screen something as below without any errors:
-[[setup/bower_install_done.png|setup guide]]
+   [[setup/bower_install.png|setup guide]]
 
-9. Now, install grunt-cli in the same way using following command:
+    Once bower is successfully installed you should be able to see screen something as below without any errors:
 
-**npm install –g grunt-cli**
+    [[setup/bower_install_done.png|setup guide]]
 
-[[setup/grunt_cli_install.png|setup guide]]
+9. Now install grunt-cli in the same way using following command:
 
-Once grunt-cli is successfully installed you should be able to see screen something as below without any errors:
-[[setup/grunt_cli_install_done.png|setup guide]]
+    **npm install –g grunt-cli**
 
+    [[setup/grunt_cli_install.png|setup guide]] 
+
+    grunt-cli is successfully installed you should be able to see screen something as below without any  errors:
+
+    [[setup/grunt_cli_install_done.png|setup guide]]
+	
 10. Now to install all the dependencies, again go inside arena-web folder and run following command in the root directory where package.json is present:
 
-**npm install**
+   **npm install**
 
-[[setup/arena_install_dependency.png|setup guide]]
-If you are using bower for first time it may ask some additional parameters like report anonymous usage, press y or n based on your preference.
-[[setup/arena_dependency_install_progress.png|setup guide]]
-Once everything is successfully installed, you should be able to see a screen as below without any errors:
-[[setup/arena_dependency_install_done.png|setup guide]]
+    [[setup/arena_install_dependency.png|setup guide]]
+    If you are using bower for first time it may ask some additional parameters like report anonymous usage, press y or n based on your preference.
+    [[setup/arena_dependency_install_progress.png|setup guide]]
+    Once everything is successfully installed, you should be able to see a screen as below without any errors:
+    [[setup/arena_dependency_install_done.png|setup guide]]
 
 11. Now, open the command prompt and navigate to config folder inside arena-web. Run following command to set all configuration properties as the environment variables:
 
-**dev-local**
+    **dev-local**
 
-[[setup/pre_build_set_property.png|setup guide]]
+    [[setup/pre_build_set_property.png|setup guide]]
 
 12. Once all the properties all set, go to parent directory arena-web and run grunt in the same window. This will build the application.
-[[setup/arena_app_build.png|setup guide]]
+    [[setup/arena_app_build.png|setup guide]]
 
-This will perform the following tasks:
-a. Clean the build directory.
-b. Populate **config.js** with the environment variables.
-c. Package all the JS code into a single file using Browserify and put it in build/js/bundle.js.
-d. Package and minify all css code into a single file using the cssmin grunt plugin, and put it in build/css/bundle.css.
-e. Copy all html and image file over to build.
-[[setup/arena_app_build_done.png|setup guide]]
+	This will perform the following tasks:
+	a. Clean the build directory.
+	b. Populate **config.js** with the environment variables.
+	c. Package all the JS code into a single file using Browserify and put it in build/js/bundle.js.
+	d. Package and minify all css code into a single file using the cssmin grunt plugin, and put it in build/css/bundle.css.
+	e. Copy all html and image file over to build.
+	[[setup/arena_app_build_done.png|setup guide]]
 
-Also you we see a new build folder in arena-web directory if you are running it first time.
-[[setup/arena_build_folder.png|setup guide]]
+    Also you we see a new build folder in arena-web directory if you are running it first time.
+    [[setup/arena_build_folder.png|setup guide]]
 
-Also, if you want to release the app run:									
-**grunt release**
-Release is similar to build, but it works out of the build directory and minifies all the javascript. It copies everything to release.
+	Also, if you want to release the app run:									
+	**grunt release**
+	Release is similar to build, but it works out of the build directory and minifies all the javascript. It copies everything to release.
 
-Also, you can jslint to validate the js files. For this purpose execute following command inside web-arena folder:
-**grunt jslint**
-This will validate all js files by grunt-contrib-jshint.
-[[setup/jslint_start.png|setup guide]]
-[[setup/jslint_finish.png|setup guide]]
+	Also, you can jslint to validate the js files. For this purpose execute following command inside web-arena folder:
+	**grunt jslint**
+	This will validate all js files by grunt-contrib-jshint.
+	[[setup/jslint_start.png|setup guide]]
+	[[setup/jslint_finish.png|setup guide]]
 
 13. Now edit the C:\Windows\System32\drivers\etc\hosts file to map loopback IP 127.0.0.1 to **arena.cloud.topcoder.com**. Also map IP address of the Topcoder VM you asked in section 6 to **tc.cloud.topcoder.com**.  Make sure your text editor has administrator permissions, if not run it as administrator.
-[[setup/text_editor_admin_permission.png|setup guide]]
-[[setup/domain_ip_mapping.png|setup guide]]
+
+	[[setup/text_editor_admin_permission.png|setup guide]]
+	[[setup/domain_ip_mapping.png|setup guide]]
 
 ##8. Run the application
-http-server, a simple static webserver, is one of the dev dependencies. To serve the app from the build directory on port 3000, simply run following command in arena-web folder:
+	http-server, a simple static webserver, is one of the dev dependencies. To serve the app from the build directory on port 3000, simply run following command in arena-web folder:
 
-**npm run start_win**
+	**npm run start_win**
 
-[[setup/arena_web_run.png|setup guide]]
-[[setup/arena_web_running.png|setup guide]]
+	[[setup/arena_web_run.png|setup guide]]
+	[[setup/arena_web_running.png|setup guide]]
 
-Open your browser and go to arena.cloud.topcoder.com:3000 to access the application.
-[[setup/web_arena_home_page.png|setup guide]]
+	Open your browser and go to arena.cloud.topcoder.com:3000 to access the application.
+	[[setup/web_arena_home_page.png|setup guide]]
