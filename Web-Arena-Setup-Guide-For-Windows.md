@@ -62,9 +62,9 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 [[setup/nodejs_installation_progress.png|setup guide]]
 [[setup/nodejs_installation_finish.png|setup guide]]
 
-3. Once the installation is done, open the command prompt and run following commands to verify the successful installation as shown below:
-**node –v**
-**npm –v**
+3. Once the installation is done, open the command prompt and run following commands to verify the successful installation as shown below:<br/>
+**node –v**<br/>
+**npm –v**<br/>
 These commands should display version of the installed node and npm
 [[setup/nodejs_installation_verify.png|setup guide]]
 
@@ -140,11 +140,11 @@ These commands should display version of the installed node and npm
     [[setup/arena_build_folder.png|setup guide]]
 
 	Also, if you want to release the app run:									
-	**grunt release**
+	**grunt release**<br/>
 	Release is similar to build, but it works out of the build directory and minifies all the javascript. It copies everything to release.
 
-	Also, you can jslint to validate the js files. For this purpose execute following command inside web-arena folder:
-	**grunt jslint**
+	Also, you can jslint to validate the js files. For this purpose execute following command inside web-arena folder:<br/>
+	**grunt jslint**<br/>
 	This will validate all js files by grunt-contrib-jshint.
 	[[setup/jslint_start.png|setup guide]]
 	[[setup/jslint_finish.png|setup guide]]
