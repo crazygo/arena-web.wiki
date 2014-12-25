@@ -3,15 +3,15 @@ Topcoder has a Web Arena for Single Round Match contests. This is client-side of
 
 ##2. Application Structure
 The application follows directory structure provided below: 
-**app** – contains the source code of application
-**config** – contains the configuration file for linux and windows
-**new_relic** – contains files required for integration with new relic server monitor 
-**thirdparty** – contains thirdparty plugins used in the applications
-**Gruntfile.js** –  the Grunt configuration file 
-**package.json** – the nodejs configuration file
-**bower.json** – the bower configuration file
-**Procfile, heroku.js** – configuration related to Heroku platform
-**.git*** files – files related to git required to checkout dependency sources  
+* **app** – contains the source code of application
+* **config** – contains the configuration file for linux and windows
+* **new_relic** – contains files required for integration with new relic server monitor 
+* **thirdparty** – contains thirdparty plugins used in the applications
+* **Gruntfile.js** –  the Grunt configuration file 
+* **package.json** – the nodejs configuration file
+* **bower.json** – the bower configuration file
+* **Procfile, heroku.js** – configuration related to Heroku platform
+* **.git*** files – files related to git required to checkout dependency sources  
 
 ##3. Configuration##
 Even though this is a client-side app, most of the properties of this application are configurable. As we still try to follow 12factor, the configuration variables are expected to be set as environment variables. Values of the properties are present in the scripts inside config folder, and will be substituted into the app/js/config.js file on build.
