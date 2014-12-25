@@ -50,7 +50,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 ## 7. Deployment Instructions
 
-1. Go to nodejs.org/download and download 32-bit or 64-bit NodeJS installer based on your system.
+1. Go to http://nodejs.org/download and download 32-bit or 64-bit NodeJS installer based on your system.
 [[setup/nodejs_download_page.png|setup guide]]
 
 2. Click the downloaded installer and install NodeJS on your system.
@@ -68,7 +68,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 These commands should display version of the installed node and npm
 [[setup/nodejs_installation_verify.png|setup guide]]
 
-4. Next go to git-scm.com/download/win and download Git installer. Click the installer and install Git as below:
+4. Next go to http://git-scm.com/download/win and download Git installer. Click the installer and install Git as below:
 [[setup/git_download_page.png|setup guide]]
 [[setup/git_installation_start.png|setup guide]]
 [[setup/git_installer_accept_agreement.png|setup guide]]
