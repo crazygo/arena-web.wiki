@@ -155,12 +155,12 @@ These commands should display version of the installed node and npm
 	[[setup/domain_ip_mapping.png|setup guide]]
 
 ##8. Run the application
-	http-server, a simple static webserver, is one of the dev dependencies. To serve the app from the build directory on port 3000, simply run following command in arena-web folder:
+http-server, a simple static webserver, is one of the dev dependencies. To serve the app from the build directory on port 3000, simply run following command in arena-web folder:
 
-	**npm run start_win**
+**npm run start_win**
 
-	[[setup/arena_web_run.png|setup guide]]
-	[[setup/arena_web_running.png|setup guide]]
+[[setup/arena_web_run.png|setup guide]]
+[[setup/arena_web_running.png|setup guide]]
 
-	Open your browser and go to arena.cloud.topcoder.com:3000 to access the application.
-	[[setup/web_arena_home_page.png|setup guide]]
+Open your browser and go to http://arena.cloud.topcoder.com:3000 to access the application.
+[[setup/web_arena_home_page.png|setup guide]]
