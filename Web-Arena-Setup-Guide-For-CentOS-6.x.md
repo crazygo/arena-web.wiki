@@ -50,17 +50,17 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 ## 7. Deployment Instructions
 
-  1. Update software repository to the latest versions:
+1. Update software repository to the latest versions:
 
-    `yum -y update`
+  `yum -y update`
 
  [[setup/centos6/yum_update.png|yum update]]
 
-  2. Install nodejs by executing the following command:
+2. Install nodejs by executing the following command:
 
-    `yum -y install nodejs`
+  `yum -y install nodejs`
 
-[[setup/centos6/yum_install_nodejs.png|yum install nodejs]]
+  [[setup/centos6/yum_install_nodejs.png|yum install nodejs]]
 
 3. Once the installation is done, open the command prompt and run following commands to verify the successful installation as shown below:
 
@@ -70,23 +70,23 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
   These commands should display version of the installed node and npm.
 
-[[setup/centos6/node_version.png|node version]]
+  [[setup/centos6/node_version.png|node version]]
 
 4. Install git with the following command:
 
   `yum -y install git`
 
-[[setup/centos6/yum_install_git.png|yum install git]]
+  [[setup/centos6/yum_install_git.png|yum install git]]
 
 5. After finishing the setup, verify the installation by executing the `git` command in the terminal as below
 
-[[setup/centos6/verify_git.png|verify git]]
+  [[setup/centos6/verify_git.png|verify git]]
 
 6. Go to a directory of choice where you want to check out the code from Github and run following command to clone the arena-web: 
 
   `git clone https://github.com/appirio-tech/arena-web`
 
-[[setup/centos6/git_clone.png|git clone arena-web]]
+  [[setup/centos6/git_clone.png|git clone arena-web]]
 
 7. Now you can go to the folder where you cloned the repository in step 6 & you should be able to see the source code in the arena-web folder.
 
@@ -96,7 +96,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
   Once bower is successfully installed you should be able to see screen something as below without any errors:
 
-[[setup/centos6/npm_bower.png|npm install bower]]
+  [[setup/centos6/npm_bower.png|npm install bower]]
 
 9. Now install grunt-cli in the same way using following command:
 
@@ -104,7 +104,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
   Once grunt-cli is successfully installed you should be able to see screen something as below without any errors:
 
-[[setup/centos6/npm_grunt-cli.png|npm install grunt-cli]]
+  [[setup/centos6/npm_grunt-cli.png|npm install grunt-cli]]
 
 10. Now to install all the dependencies, again go inside arena-web folder and run the following command in the root directory where package.json is present:
 
@@ -114,36 +114,36 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
   Once everything is successfully installed, you should be able to see a screen as below without any errors:
 
-[[setup/centos6/npm_install2.png|npm install]]
+  [[setup/centos6/npm_install2.png|npm install]]
 
-  Note: If you are using root user and get the following message: 
-npm WARN cannot run in wd arena-web@14.11.9 bower install (wd=/root/arena-web)
+  Note: If you are using root user and get the following message:
+  npm WARN cannot run in wd arena-web@14.11.9 bower install (wd=/root/arena-web)
 
-[[setup/centos6/npminstall.png|npm install]]
+  [[setup/centos6/npminstall.png|npm install]]
 
   Bower was not executed you should run it manually with the command:
 
   `bower install --allow-root`
 
-[[setup/centos6/bower_install_manual.png|bower install]]
+  [[setup/centos6/bower_install_manual.png|bower install]]
 
 11. Now, in the terminal navigate to config folder inside arena-web. Run following command to set all configuration properties as the environment variables:
 
   `source dev-local.sh`
 
-[[setup/centos6/config_env_var.png|env variables]]
+  [[setup/centos6/config_env_var.png|env variables]]
 
 12. Once all the properties all set, go to parent directory arena-web and run `grunt` in the same window. This will build the application.
 
-[[setup/centos6/grunt1.png|grunt]]
+  [[setup/centos6/grunt1.png|grunt]]
 
   This will perform the following tasks: a. Clean the build directory. b. Populate **config.js** with the environment variables. c. Package all the JS code into a single file using Browserify and put it in build/js/bundle.js. d. Package and minify all css code into a single file using the cssmin grunt plugin, and put it in build/css/bundle.css. e. Copy all html and image file over to build.
 
-[[setup/centos6/grunt.png|grunt]]
+  [[setup/centos6/grunt.png|grunt]]
 
   Also you we see a new build folder in arena-web directory if you are running it first time.
 
-[[setup/centos6/build_dir.png|build dir]]
+  [[setup/centos6/build_dir.png|build dir]]
 
   Also, if you want to release the app run:
 
@@ -156,20 +156,20 @@ npm WARN cannot run in wd arena-web@14.11.9 bower install (wd=/root/arena-web)
 
   This will validate all js files by grunt-contrib-jshint.
 
-[[setup/centos6/grunt_jslint.png|grunt jslint]]
+  [[setup/centos6/grunt_jslint.png|grunt jslint]]
 
 13. Now edit the /etc/hosts file to map loopback IP 127.0.0.1 to arena.cloud.topcoder.com. Also map IP address of the Topcoder VM you asked in section 6 to tc.cloud.topcoder.com. Make sure your text editor has root permissions, if not run it as administrator.
 
-[[setup/centos6/hosts.png|hosts file]]
+  [[setup/centos6/hosts.png|hosts file]]
 
 ##8. Run the application
 
-http-server, a simple static webserver, is one of the dev dependencies. To serve the app from the build directory on port 3000, simply run following command in arena-web folder:
+  http-server, a simple static webserver, is one of the dev dependencies. To serve the app from the build directory on port 3000, simply run following command in arena-web folder:
 
-`npm run start`
+  `npm run start`
 
-[[setup/centos6/npm_run_start.png|npm run start]]
+  [[setup/centos6/npm_run_start.png|npm run start]]
 
-Open your browser and go to http://arena.cloud.topcoder.com:3000 to access the application.
+  Open your browser and go to http://arena.cloud.topcoder.com:3000 to access the application.
 
-[[setup/centos6/app.png|arena]]
+  [[setup/centos6/app.png|arena]]
