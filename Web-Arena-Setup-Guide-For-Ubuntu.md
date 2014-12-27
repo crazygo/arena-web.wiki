@@ -52,9 +52,9 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 1. Update software repository to the latest versions:
 
-  sudo apt-get update
+  `sudo apt-get update`
 
-  sudo apt-get -y upgrade
+  `sudo apt-get -y upgrade`
 
  [[setup/ubuntu/apt_update.png|apt update]]
  [[setup/ubuntu/apt_upgrade.png|apt upgrade]]
