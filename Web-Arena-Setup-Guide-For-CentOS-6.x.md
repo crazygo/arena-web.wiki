@@ -1,0 +1,1 @@
+[[setup/centos6/yum_update.png|yum update]]
