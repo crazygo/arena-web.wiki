@@ -1,1 +1,1 @@
-[[setup/mac/NodeInstallerDownload.tiff|setup guide]]
+[[setup/mac/DeployVerify.PNG|setup guide]]
