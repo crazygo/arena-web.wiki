@@ -69,22 +69,23 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 4. Next check if git is already installed or not (where in few Mac OS X versions, it comes by default)
 
-  a. Verify the installation by typing git in the Terminal as below (if it is not installed or not in the path it   will print command not found): 
+  a. Verify the installation by typing git in the Terminal as below (if it is not installed or not in the path it will print command not found):
 [[setup/mac/GitInstallationVerify.PNG|setup guide]]
 
   b. So, If git is not installed by default with your OS X Version, just go to http://git-scm.com/download/mac and  download Git installer. 
 [[setup/mac/GitDownload.PNG|setup guide]]
 
-  If download didn’t start automatically, click “click here to download manually”. You’ll be navigated to http://sourceforge.net/projects/git-osx-installer/files/ choose required version as per your choice and download .dmg file
+     If download didn’t start automatically, click “**click here to download manually**”. 
+     You’ll be navigated to http://sourceforge.net/projects/git-osx-installer/files/ choose required version as per your choice and download **.dmg** file
 [[setup/mac/GitDownloadInstallerSF.PNG|setup guide]]
 
-  Upon clicking downloaded installer, you’ll see it getting mounted and opened up with the contents in it.
+     Upon clicking downloaded installer, you’ll see it getting mounted and opened up with the contents in it.
   [[setup/mac/GitInstaller-1.PNG|setup guide]]
 
-  Click .pkg file shown in it. If you see an error like this
+     Click .pkg file shown in it. If you see an error like this.
 [[setup/mac/GitAppRunError.PNG|setup guide]]
 
-  Just do a right click on .pkg again, now click “Open” in that menu, you’ll see this window now
+     Just do a right click on .pkg again, now click “Open” in that menu, you’ll see this window now.
 [[setup/mac/GitAppRun.PNG|setup guide]]
 
   Now just click “Open” and continue through steps.
