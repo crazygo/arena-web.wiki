@@ -1,0 +1,1 @@
+[[setup/ubuntu/app.png|app]]
