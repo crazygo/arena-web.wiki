@@ -50,15 +50,15 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 ## 7. Deployment Instructions
 
-1. Update software repository to the latest versions:
+  1. Update software repository to the latest versions:
 
-  `yum -y update`
+    `yum -y update`
 
-[[setup/centos6/yum_update.png|yum update]]
+ [[setup/centos6/yum_update.png|yum update]]
 
-2. Install nodejs by executing the following command:
+  2. Install nodejs by executing the following command:
 
-  `yum -y install nodejs`
+    `yum -y install nodejs`
 
 [[setup/centos6/yum_install_nodejs.png|yum install nodejs]]
 
