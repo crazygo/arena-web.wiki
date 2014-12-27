@@ -52,5 +52,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 1. Update software repository to the latest versions:
 
+`yum -y update`
 
 [[setup/centos6/yum_update.png|yum update]]
+
