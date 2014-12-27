@@ -85,7 +85,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
      Click .pkg file shown in it. If you see an error like this.
 [[setup/mac/GitAppRunError.PNG|setup guide]]
 
-     Just do a right click on .pkg again, now click “Open” in that menu, you’ll see this window now.
+     Just do a right click on .pkg again, now click “Open” in that menu, you’ll see this
 [[setup/mac/GitAppRun.PNG|setup guide]]
 
   Now just click “Open” and continue through steps.
@@ -97,6 +97,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 [[setup/mac/GitInstallationVerify.PNG|setup guide]]
 
 5. Go to a directory of choice where you want to check out the code from Github and run following command to clone the arena-web:
+
     **git clone https://github.com/appirio-tech/arena-web**
 [[setup/mac/GitClone-2.PNG|setup guide]]
 
@@ -105,6 +106,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 7. Next, install bower globally by running following command in the command prompt:
 
    **npm install bower –g** (add sudo if it prompts an error)
+
     Once bower is successfully installed you should be able to see screen something as below without any errors:
 [[setup/mac/BowerInstall.PNG|setup guide]]
 
@@ -128,6 +130,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
     **. ./dev-local.sh** (or source dev-local.sh)
     [[setup/mac/LocalVarsSet.PNG|setup guide]]
+
 **   (if you see any permission error in executing it, give proper permissions to it and run again)**
    _You can verify if variables are set, by simply printing any variable stated in script as above._
 
@@ -142,7 +145,7 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 	e. Copy all html and image file over to build.
 
     Also you we see a new build folder in arena-web directory if you are running it first time.
-[[setup/mac/BuildFolder.PNG|setup guide]]
+    [[setup/mac/BuildFolder.PNG|setup guide]]
 
 	Also, if you want to release the app run:									
 	**grunt release**<br/>
@@ -155,7 +158,9 @@ Once you get your VM IP, you need to add the following line in your hosts file a
 
 	This will validate all js files by grunt-contrib-jshint.
 
-12. Now edit the **/etc/hosts** file to map loopback IP 127.0.0.1 to **arena.cloud.topcoder.com**. Also map IP address of the Topcoder VM you asked in section 6 to **tc.cloud.topcoder.com**. Make sure your editor has administrator permissions, if not run it as administrator.
+12. Now edit the **/etc/hosts** file to map loopback IP 127.0.0.1 to **arena.cloud.topcoder.com**. 
+Also map IP address of the Topcoder VM you asked in section 6 to **tc.cloud.topcoder.com**. 
+Make sure your editor has administrator permissions, if not run it as administrator.
         Here I’ve used ‘sudo nano /etc/hosts’
 [[setup/mac/hostsFileModify.PNG|setup guide]]
 
