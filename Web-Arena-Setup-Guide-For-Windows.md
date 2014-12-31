@@ -10,7 +10,7 @@ And instructions to connect afterwards are here:
 
 http://www.topcoder.com/wiki/display/projects/Connect+Using+SSH+Key.
 
-Once you get your VM IP, you need to add the following line in your **hosts** file as shown in section 7.13
+Once you get your VM IP, you need to add the following line in your **hosts** file as shown in section 2.13
 
     <<vm-ip>>	tc.cloud.topcoder.com
 
