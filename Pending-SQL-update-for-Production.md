@@ -1,6 +1,6 @@
 ### TopCoder Competition Engine - Automatically End Matches
 
-auto_end DECIMAL(1,0) default 0
+    auto_end DECIMAL(1,0) default 0
 
 ### TopCoder Competition Engine - Return Time Infos When Opening Problems
 
