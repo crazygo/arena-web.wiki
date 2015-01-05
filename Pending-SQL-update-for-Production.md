@@ -1,4 +1,4 @@
-=== TopCoder Competition Engine - Return Time Infos When Opening Problems
+### TopCoder Competition Engine - Return Time Infos When Opening Problems
 
 database informixoltp;
 
