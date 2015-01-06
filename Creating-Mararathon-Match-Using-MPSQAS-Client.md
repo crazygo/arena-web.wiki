@@ -24,18 +24,18 @@ This is a guide to teach you how to create marathon matches using `MPSQAS Tool`.
 
 6. At this point you will have to wait for the problem to be approved. To check the status, in the menu click `"Problems" -> "Main Long Problem Room"`. 
 
-    [[tutorials/marathon-mpsqa/mpsqa_pending_problem.png | Pending Problem]]
+    [[tutorials/marathon-mpsqa/mpsqa_pending_problem.PNG | Pending Problem]]
 
 
 ## Approving a Problem (for Admin Role)
 1. Login using your credentials. Make sure that `Use SSL` is unchecked.
 2. To open pending problems, in the menu click `"Admin" -> "Pending Long Problems"` then you will see a list of `Pending Proposals`. Select a problem in the list then click `View Problem.`
 
-    [[tutorials/marathon-mpsqa/mpsqa_pending_proposals.png | Pending Proposals]]
+    [[tutorials/marathon-mpsqa/mpsqa_pending_proposals.PNG | Pending Proposals]]
 
 3. Alternatively, you can just type the problem name on the `Search Box` then click `Go`.
 
-    [[tutorials/marathon-mpsqa/mpsqa_search.png | Search]]
+    [[tutorials/marathon-mpsqa/mpsqa_search.PNG | Search]]
 
 4. With the Problem opened:
   1. Click on the `Admin` tab.
@@ -49,7 +49,7 @@ This is a guide to teach you how to create marathon matches using `MPSQAS Tool`.
 1. In this step, we assume that the problem is already approved. On the menu, click `"Problems -> Main Long Problem Room"`, you will see your created problem already approved(in this example it's in Final Testing).
 2. Select the problem and click `View Problem` button.
 
-    [[tutorials/marathon-mpsqa/mpsqa_problem_final.png | Problem Status]]
+    [[tutorials/marathon-mpsqa/mpsqa_problem_final.PNG | Problem Status]]
 
 3. In the `Statement Editor` tab: 
   1. Check the `Simple Math` category. Then click `Save Statement` button. <strong>NOTE: If you can't see the checkboxes try resizing the window.</strong>
@@ -66,7 +66,7 @@ This is a guide to teach you how to create marathon matches using `MPSQAS Tool`.
 
   4. Change problem statement part to `Introduction`. Fill the textarea, when you're done click `Save Statement`.
 
-    [[tutorials/marathon-mpsqa/mpsqa_introduction.png | Introductiom]]
+    [[tutorials/marathon-mpsqa/mpsqa_introduction.PNG | Introductiom]]
 
 4. In the `Test Data` tab:
   1. Add new test cases by clicking the `New` button. Try adding 6 Test Cases.
