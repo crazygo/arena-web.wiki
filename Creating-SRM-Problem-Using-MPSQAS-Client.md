@@ -2,11 +2,11 @@
 ## Create the SRM Problem
 1.Run mpsqas-client/mpsqas.bat (or mpsqas.sh). Uncheck “Use SSL”, login as **_sandking/password_**
 
-[[tutorials/srm-mpsqas/mpsqas_client_login.png | content ]]
+[[tutorials/srm-mpsqas/mpsqas_client_login.PNG | content ]]
 
 2.Click “Problems” -> “Main Individual Problem Room”, then click “Create Problem” button.
  
-[[tutorials/srm-mpsqas/create_problem.png| content ]]
+[[tutorials/srm-mpsqas/create_problem.PNG | content ]]
 
 3.Input
 * “Class Name” as “TestProb”
@@ -17,27 +17,27 @@
 
 “Division 2” and “Easy” Then click “Submit” button.
  
-[[tutorials/srm-mpsqas/submit_new_problem.png| content ]]
+[[tutorials/srm-mpsqas/submit_new_problem.PNG | content ]]
 
 4.Click “Problems” -> “Main Individual Problem Room”, then “Select the TestProblem”, Click “View Problem” button 
  
-[[tutorials/srm-mpsqas/view_problem.png| content ]]
+[[tutorials/srm-mpsqas/view_problem.PNG | content ]]
 
 5.The definition is almost ready, just select problem type with “Simple Math”
  
-[[tutorials/srm-mpsqas/problem_type.png| content ]]
+[[tutorials/srm-mpsqas/problem_type.PNG | content ]]
 
 6.Now we need to edit the Introduction, Notes, Constraints,  you can following the snapshots or fill anything you like
  
-[[tutorials/srm-mpsqas/introduction.png| content ]]
+[[tutorials/srm-mpsqas/introduction.PNG | content ]]
 
-[[tutorials/srm-mpsqas/constraints.png| content ]]
+[[tutorials/srm-mpsqas/constraints.PNG | content ]]
 
 Click the “Save Statement” in the right part of panel
 
 7.Click the “Statement Preview”, and click “Generate Preview”, you can see the following problem statement
  
-[[tutorials/srm-mpsqas/generate_preview.png| content ]]
+[[tutorials/srm-mpsqas/generate_preview.PNG | content ]]
 
 Don’t forget to submit the problem again
 ## Publish the problem
@@ -45,11 +45,11 @@ Don’t forget to submit the problem again
 
 2.Click “Admin” -> “Pending Single Problems”, then select the problem and Click “View Problem”
 
-[[tutorials/srm-mpsqas/view_problem_1.png| content ]]
+[[tutorials/srm-mpsqas/view_problem_1.PNG | content ]]
 
 3.Click “Admin” tab, and select Status to “Final Testing”, then select user “lightspeed” and click “Add” to assign him as a tester, and then click “Save Changes”
 
-[[tutorials/srm-mpsqas/final_testing.png| content ]]
+[[tutorials/srm-mpsqas/final_testing.PNG | content ]]
 
 ## Create problem solution
 1.Logout and Login as **_sandking/password_**.
@@ -68,18 +68,18 @@ Don’t forget to submit the problem again
 	    }
 	}
  
-[[tutorials/srm-mpsqas/problem_solution.png| content ]]
+[[tutorials/srm-mpsqas/problem_solution.PNG | content ]]
 
 3.Go to “Test Data” tab, add at least 5 test cases, make 2 of them as an example, click “Submit” make sure the problem can be submitted successfully.
  
-[[tutorials/srm-mpsqas/test_data.png| content ]]
+[[tutorials/srm-mpsqas/test_data.PNG | content ]]
 
 ## Test Java in mpsqas client
 1.Logout and Login as **_lightspeed/password_**.
 
 2.Click “Problems” -> “Main Individual Problem Room”, then click “View Problem” button 
  
-[[tutorials/srm-mpsqas/view_problem_java.png| content ]]
+[[tutorials/srm-mpsqas/view_problem_java.PNG | content ]]
 
 3.Go to “Solution” tab, Select language with “Java”, paste following code and click “Compile”
  
@@ -98,15 +98,15 @@ Don’t forget to submit the problem again
             }
     }
 
-[[tutorials/srm-mpsqas/problem_solution_java.png| content ]]
+[[tutorials/srm-mpsqas/problem_solution_java.PNG | content ]]
 
 4.Go to “Test Data” tab, and select one example test data, click “Test”
  
-[[tutorials/srm-mpsqas/test_data_java.png| content ]]
+[[tutorials/srm-mpsqas/test_data_java.PNG | content ]]
 
 5.You can reduce the values of “execution time limit” or “memory limit” as user **_sandking/password_**, and click “Save Statement”, you can first set Time limit = 1 Memory limit = default, and then Time limit = default and Memory limit = 12
  
-[[tutorials/srm-mpsqas/definition_change_java.png| content ]]
+[[tutorials/srm-mpsqas/definition_change_java.PNG | content ]]
 
 6.We can see the result of Time limit with 1 millsecond
  
