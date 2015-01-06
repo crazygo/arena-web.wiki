@@ -2,7 +2,7 @@
 ## Create the SRM Problem
 1.Run mpsqas-client/mpsqas.bat (or mpsqas.sh). Uncheck “Use SSL”, login as **_sandking/password_**
 
-[[tutorials/srm-mpsqas/mpsqas_client_login.png| content ]]
+[[tutorials/srm-mpsqas/mpsqas_client_login.png | content ]]
 
 2.Click “Problems” -> “Main Individual Problem Room”, then click “Create Problem” button.
  
