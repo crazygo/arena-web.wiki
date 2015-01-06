@@ -32,7 +32,7 @@ This is a guide to teach you how to create marathon matches using `Admin Tool`.
 
 8. The other buttons will now be enabled. Click the `Segments` button.
 
-[[tutorials/marathon-admintool/admin_round_click_segment.PNG | Segment button]]
+    [[tutorials/marathon-admintool/admin_round_click_segment.PNG | Segment button]]
 
 9. On `Round Segments` window: 
  1. Change `Registration Start` date and `Coding Start` date.
