@@ -8,7 +8,7 @@ This is a guide to teach you how to create marathon matches using `MPSQAS Tool`.
 1. Run `mpsqas.bat` for Windows or `mpsqas.sh` for Linux. 
 2. Login using your credentials. Make sure that `Use SSL` is unchecked.
 
-[[tutorials/marathon-mpsqa/mpsqa_login.png | Login]]
+    [[tutorials/marathon-mpsqa/mpsqa_login.png | Login]]
 
 3. Click `"Problems" -> "Main Long Problem Room"` in the menu. 
 
