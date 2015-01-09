@@ -1,5 +1,5 @@
 * Login VM as apps
-* Switch `api` account (password is t0pc0der)
+* Switch `api` account (password is `t0pc0der`)
 * killall node
 * cd tc-api
 * git pull
