@@ -11,7 +11,7 @@
 | plinehan    | password    | User    |
 | wyzmo    | password    | User    |
 | cartajs    | password    | User    |
-| ksmith    | password    | User    |
+| ksmith    | password    | User, Web Arena Super    |
 | Yoshi    | password    | User    |
 | dok_tester    | password    | User    |
 | dok_tester1    | password    | User    |
