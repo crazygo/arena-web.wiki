@@ -21,4 +21,5 @@
     INSERT INTO 'informix'.group (group_id,group_desc,access_id) VALUES (60,'Web Arena Super User',null);
 
 to add any user to have Super user role, it can be
+
     INSERT INTO 'informix'.group_user VALUES (60,<<user id>>);
