@@ -1,6 +1,3 @@
-Creating Mararathon Match Using Admin Tool
-================
-
 This is a guide to teach you how to create marathon matches using `Admin Tool`. 
 
 ## Creating a contest
