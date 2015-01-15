@@ -1,6 +1,6 @@
 Currently, the source code for TopCoder Competition Engine repositories are all moved to github.
 
-Following are 
+Following are related repositories. If you don't have access, please post in the corresponding challenge forum to request access, **Be sure to post your github account**.
 
 https://github.com/appirio-tech/arena-glue
 
