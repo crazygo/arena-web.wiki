@@ -1,6 +1,6 @@
 # Create and test problem
 ## Create SRM Problem
-1.Run mpsqas-client/mpsqas.bat (or mpsqas.sh) locally or by Java Web Start (http://tc.cloud.topcoder.com/contest/arena/MPSQASProd.jnlp). 
+1.Run `mpsqas-client/mpsqas.bat` (or `mpsqas.sh`) locally or though Java Web Start using http://tc.cloud.topcoder.com/contest/arena/MPSQASProd.jnlp. 
 You may meet Java Security problem, please follow https://www.java.com/en/download/help/java_blocked.xml to add http://tc.cloud.topcoder.com to the Exception Site list.
 
 Uncheck “Use SSL”, login as **_sandking/password_**
