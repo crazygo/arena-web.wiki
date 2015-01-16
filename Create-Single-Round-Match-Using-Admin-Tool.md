@@ -1,7 +1,7 @@
-This is a guide to teach you how to create Single Round Match (SRM) using `Admin Tool`. 
-
 ## Creating a contest
-1. Run `admin.bat` for Windows or `admin.sh` for Others. Uncheck `Use SSL`, login as **_heffan/password_**.
+1. Run `admin.bat` for Windows or `admin.sh` for Others. Or through Java Web Start using http://tc.cloud.topcoder.com/contest/arena/ContestAdminToolProd.jnlp. You may meet Java Security problem, please follow https://www.java.com/en/download/help/java_blocked.xml to add http://tc.cloud.topcoder.com to the Exception Site list.
+
+Uncheck `Use SSL`, login as **_heffan/password_**.
 
 [[tutorials/srm-admintool/admin_client_login.PNG | image ]]
 
