@@ -1,11 +1,6 @@
-Creating Mararathon Match Using MPSQAS Tool
-================
-
-This is a guide to teach you how to create marathon matches using `MPSQAS Tool`. 
-
 ## Creating a contest
 
-1. Run `mpsqas.bat` for Windows or `mpsqas.sh` for Linux. 
+1. Run `mpsqas.bat` for Windows or `mpsqas.sh` for Linux, or though Java Web Start using http://tc.cloud.topcoder.com/contest/arena/MPSQASProd.jnlp. You may meet Java Security problem, please follow https://www.java.com/en/download/help/java_blocked.xml to add http://tc.cloud.topcoder.com to the Exception Site list.. 
 2. Login using your credentials. Make sure that `Use SSL` is unchecked.
 
     [[tutorials/marathon-mpsqa/mpsqa_login.png | Login]]
