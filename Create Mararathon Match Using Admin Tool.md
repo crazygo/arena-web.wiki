@@ -1,8 +1,6 @@
-This is a guide to teach you how to create marathon matches using `Admin Tool`. 
-
 ## Creating a contest
 
-1. Run `admin.bat` for Windows or `admin.sh` for Linux.
+1. Run `admin.bat` for Windows or `admin.sh` for Linux. Or through Java Web Start using http://tc.cloud.topcoder.com/contest/arena/ContestAdminToolProd.jnlp. You may meet Java Security problem, please follow https://www.java.com/en/download/help/java_blocked.xml to add http://tc.cloud.topcoder.com to the Exception Site list.
 2. Login using your credentials.
 
     [[tutorials/marathon-admintool/admin_login.PNG|admin log]]
