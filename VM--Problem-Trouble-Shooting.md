@@ -29,4 +29,21 @@ the main reason is there are problem with SVN server. to get round it, is to use
 4. relogin as tc account to make sure the environment variable take affect.
 5. rebuild as above.
 
+# Problem with Compilation and Testing
+
+If you meet problem like 
+
+`Could not compile solution. Error :Unable to execute HTTP request: Connection to http://localhost:9324 refused`
+
+it is because the local SQS service is down, you can fix it by the following steps.
+
+1. login as `apps` account.
+2. run `jps` to find the process id for elasticmq-server-x.x.x.jar
+3. `kill -9 <<process id>>`
+4. cd ~/dev/arena-vm
+5. `java -jar ~/dev/arena-vm/elasticmq-server-0.8.3.jar &`
+6. `sleep 10`
+7. # create local sqs queues
+`java -cp "/home/apps/app/lib/jars/*" -Darena.sqs-endpoint='http://localhost:9324' com.topcoder.arena.util.sqs.LocalSqsSetup 'http://localhost:9324' devArenaCode- compile admin-test listener-results proc-results mm-test practice srm-test`
+
 
